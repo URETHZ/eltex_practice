@@ -1,0 +1,17 @@
+O IA 192.168.4.0/24 [110/3] via 10.0.123.3, 00:43:33, FastEthernet0/0
+O IA 192.168.5.0/24 [110/3] via 10.0.123.3, 00:43:33, FastEthernet0/0
+     10.0.0.0/8 is variably subnetted, 10 subnets, 3 masks
+O E2    10.0.15.0/30 [110/20] via 10.0.123.1, 00:43:33, FastEthernet0/0
+O       10.20.23.0/24 [110/2] via 10.0.123.3, 00:43:33, FastEthernet0/0
+C       10.0.26.0/30 is directly connected, FastEthernet1/0
+O       10.20.12.0/24 [110/2] via 10.0.123.1, 00:43:33, FastEthernet0/0
+O       10.20.13.0/24 [110/2] via 10.0.123.3, 00:43:34, FastEthernet0/0
+                      [110/2] via 10.0.123.1, 00:43:34, FastEthernet0/0
+O E2    10.0.45.0/30 [110/20] via 10.0.123.1, 00:43:34, FastEthernet0/0
+O IA    10.0.38.0/30 [110/2] via 10.0.123.3, 00:43:34, FastEthernet0/0
+O IA    10.0.37.0/30 [110/2] via 10.0.123.3, 00:43:34, FastEthernet0/0
+O       10.0.67.0/30 [110/2] via 10.0.26.2, 00:46:39, FastEthernet1/0
+C       10.0.123.0/29 is directly connected, FastEthernet0/0
+O E2 192.168.1.0/24 [110/20] via 10.0.123.1, 00:43:37, FastEthernet0/0
+O E2 192.168.2.0/24 [110/20] via 10.0.123.1, 00:43:37, FastEthernet0/0
+O    192.168.3.0/24 [110/2] via 10.0.26.2, 00:46:41, FastEthernet1/0
