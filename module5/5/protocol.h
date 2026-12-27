@@ -1,0 +1,10 @@
+#ifndef LAB5_PROTOCOL_H
+#define LAB5_PROTOCOL_H
+
+#define LAB_NETLINK_PROTOCOL 31
+#define LAB_MESSAGE_TYPE 0x10
+#define LAB_MAX_PAYLOAD 256
+#define LAB_REPLY_PREFIX "Kernel echo: "
+#define LAB_REPLY_MAX (sizeof(LAB_REPLY_PREFIX) - 1 + LAB_MAX_PAYLOAD)
+
+#endif
